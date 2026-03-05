@@ -495,7 +495,7 @@
     "style-loader": "^2.0.0",
     "supports-color": "^7.2.0",
     "stylehacks": "^5.0.1",
-    "svgo": "^2.4.0",
+    "svgo": "^2.8.2",
     "tapable": "^2.2.0",
     "terser": "^5.7.1",
     "terser-webpack-plugin": "^5.1.4",

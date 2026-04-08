@@ -379,7 +379,7 @@
     "path-to-regexp": "^0.1.7",
     "path-type": "^4.0.0",
     "pbkdf2": "^3.1.2",
-    "picomatch": "^2.3.0",
+    "picomatch": "^2.3.2",
     "pkg-dir": "^4.2.0",
     "portfinder": "^1.0.28",
     "postcss-calc": "^8.0.0",
